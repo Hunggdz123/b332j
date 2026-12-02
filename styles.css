@@ -9,8 +9,9 @@
   --muted: #697f95;
   --primary: #0f62ff;
   --primary-2: #0a5fe4;
-  --primary-3: #0a52d4;
-  --title: #0c2d4d;
+  --primary-3: #1d8e50;
+  --primary-text: #1fa75c;
+  --title: #1d5a39;
   --button-1: #0d8bff;
   --button-2: #0c77f3;
   --shadow: rgba(12, 35, 66, 0.2);
@@ -183,7 +184,7 @@ body::before {
   line-height: 1.15;
   letter-spacing: 0.015em;
   font-weight: 900;
-  color: var(--primary);
+  color: var(--primary-text);
   font-family: 'Montserrat', sans-serif;
   text-align: center;
   display: flex;
@@ -217,7 +218,7 @@ body::before {
 }
 
 .logout-button:hover {
-  color: var(--primary);
+  color: var(--primary-text);
 }
 
 .balance-panel {
@@ -238,7 +239,7 @@ body::before {
 
 .balance-summary p {
   margin: 6px 0 16px;
-  color: var(--primary);
+  color: var(--primary-text);
   font-size: 1.55rem;
   font-weight: 800;
 }
@@ -510,7 +511,7 @@ body::before {
 .bottom-bar {
   width: 100%;
   display: block;
-  background: linear-gradient(135deg, #3478f6 0%, #155ee8 100%);
+  background: linear-gradient(135deg, #2dc56d, #1fa75c);
   color: white;
   text-align: center;
   padding: 14px 16px;
@@ -519,7 +520,7 @@ body::before {
   font-size: 1rem;
   line-height: 1.4;
   letter-spacing: -0.01em;
-  box-shadow: 0 8px 18px rgba(21, 94, 232, 0.22), inset 0 1px 0 rgba(255,255,255,0.22);
+  box-shadow: 0 8px 18px rgba(31, 167, 92, 0.22), inset 0 1px 0 rgba(255,255,255,0.22);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -534,7 +535,7 @@ body::before {
 .bottom-bar:hover {
   transform: translateY(-1px);
   filter: brightness(1.04);
-  box-shadow: 0 11px 22px rgba(21, 94, 232, 0.27), inset 0 1px 0 rgba(255,255,255,0.22);
+  box-shadow: 0 11px 22px rgba(31, 167, 92, 0.27), inset 0 1px 0 rgba(255,255,255,0.22);
 }
 
 .bottom-bar:active {
@@ -570,7 +571,7 @@ body::before {
   place-items: center;
   border-radius: 17px;
   background: #edf4ff;
-  color: var(--primary);
+  color: var(--primary-text);
   font-size: 1.65rem;
   font-weight: 700;
 }
