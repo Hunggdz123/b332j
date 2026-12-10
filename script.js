@@ -48,7 +48,7 @@ function loadAppState() {
     state.successSchedule = state.successSchedule || null;
     return state;
   } catch (error) {
-    console.error('Không thể đọc dữ liệu chuyển điểm đã lưu.', error);
+    console.error('Không thể đọc dữ liệu tặng điểm đã lưu.', error);
     showNotice('Không thể đọc dữ liệu điểm đã lưu. Vui lòng kiểm tra bộ nhớ trình duyệt.', pointsToAdd);
     return { balance: 0, history: [], result: null, attemptsInBatch: 0, successesInBatch: 0, successSchedule: null };
   }
@@ -76,7 +76,7 @@ function renderState() {
   if (appState.history.length === 0) {
     const emptyMessage = document.createElement('p');
     emptyMessage.className = 'history-empty';
-    emptyMessage.textContent = 'Chưa có giao dịch chuyển điểm.';
+    emptyMessage.textContent = 'Chưa có giao dịch tặng điểm.';
     transferHistory.appendChild(emptyMessage);
     return;
   }
@@ -197,18 +197,18 @@ if (transferForm) {
         : !targetAccount
           ? document.getElementById('targetAccount')
           : document.getElementById('transferAmount');
-      showNotice('Vui lòng nhập đầy đủ tài khoản nguồn, tài khoản đến và số điểm chuyển.', missingField);
+      showNotice('Vui lòng nhập đầy đủ tài khoản nguồn, tài khoản đến và số điểm tặng.', missingField);
       return;
     }
 
     const amount = Number(transferAmount);
     if (!Number.isSafeInteger(amount) || amount <= 0) {
-      showNotice('Số điểm chuyển phải là số nguyên lớn hơn 0.', document.getElementById('transferAmount'));
+      showNotice('Số điểm tặng phải là số nguyên lớn hơn 0.', document.getElementById('transferAmount'));
       return;
     }
 
     if (!isHumanVerified) {
-      showNotice('Vui lòng xác nhận "Verify you are human" trước khi chuyển điểm.', verifyBox);
+      showNotice('Vui lòng xác nhận "Verify you are human" trước khi tặng điểm.', verifyBox);
       return;
     }
 

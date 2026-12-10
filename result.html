@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Chuyển điểm thành công</title>
+    <title>Tặng điểm thành công</title>
     <link rel="icon" type="image/png" href="images/b33logo.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -180,8 +180,8 @@
           src="images/b33logo.png"
           alt="b33 logo"
         />
-        <div class="success-title" id="resultTitle">CHUYỂN THÀNH CÔNG</div>
-        <div class="result-date" id="resultDate">Ngày chuyển: --</div>
+        <div class="success-title" id="resultTitle">TẶNG ĐIỂM THÀNH CÔNG</div>
+        <div class="result-date" id="resultDate">Ngày tặng: --</div>
       </div>
 
       <div class="result-list">
@@ -194,7 +194,7 @@
           <div class="value" id="targetValue">--</div>
         </div>
         <div class="result-row">
-          <div class="label">Số điểm chuyển:</div>
+          <div class="label">Số điểm tặng:</div>
           <div class="value red" id="amountValue">--</div>
         </div>
         <div class="result-row">
@@ -213,10 +213,10 @@
       const result = state.result || {};
       const failed = result.status === 'failed';
       const resultTitle = document.getElementById('resultTitle');
-      resultTitle.textContent = failed ? 'CHUYỂN THẤT BẠI' : 'CHUYỂN THÀNH CÔNG';
+      resultTitle.textContent = failed ? 'TẶNG ĐIỂM THẤT BẠI' : 'TẶNG ĐIỂM THÀNH CÔNG';
       resultTitle.classList.toggle('is-failed', failed);
-      document.title = failed ? 'Chuyển điểm thất bại' : 'Chuyển điểm thành công';
-      document.getElementById('resultDate').textContent = 'Ngày chuyển: ' + (result.transferDate || '--');
+      document.title = failed ? 'Tặng điểm thất bại' : 'Tặng điểm thành công';
+      document.getElementById('resultDate').textContent = 'Ngày tặng: ' + (result.transferDate || '--');
       document.getElementById('sourceValue').textContent = result.sourceAccount || '--';
       document.getElementById('targetValue').textContent = result.targetAccount || '--';
       document.getElementById('amountValue').textContent = result.amount ? result.amount.toLocaleString('vi-VN') : '--';
